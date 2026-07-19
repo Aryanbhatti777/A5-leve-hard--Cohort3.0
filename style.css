@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans;
+}
+
+body,
+html {
+    width: 95%;
+    margin: 0 auto;
+}
+
+
+header {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid rgb(231, 224, 224);
+}
+
+header nav {
+    width: 80vw;
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px
+}
+
+header nav div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-logo img{
+    width: 6vw
+}
+
+.nav-logo button{
+    font-size: 14px;
+    border: none;
+    background-color: #EDDED5;
+    width: 8vw;
+    padding: 0.5rem;
+    border-radius: 1rem;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+}
+
+.nav-links h2{
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.nav-links h2 span{
+    padding: 0 0.2rem;
+    background-color: #EDDED5;
+    border-radius: 50%;
+}
+
+.nav-links button{
+    padding: 0.8rem 1.6rem;
+    border-radius: 2rem;
+    background: #fff;
+    font-size: 1rem;
+    border: 1px solid black
+}
+
+.hero{
+    display: flex;
+    justify-content: flex-end;
+    width: 80vw;
+    align-items: left;
+    flex-direction: column;
+    gap: 30px;
+    height: 70vh;
+    padding: 4.4rem 0 0.8rem 1.5rem;
+}
+
+.hero h1{
+    font-size: clamp(1rem, 6vw, 6.2rem);
+    font-weight: 100;
+    font-family: sans-serif;
+    word-spacing: 0.3rem;
+    padding-top: 30vw;
+    width: 70vw;
+}
+
+.hero p{
+    font-size: clamp(0.8rem, 6vw, 1.5rem);
+    width: 35vw;
+    font-weight: 100
+}
+
+.hero button{
+    padding: 1.3rem 1.8rem;
+    border: none;
+    border-radius: 1.8rem;
+    background-color: black;
+    color: white;
+    font-size: 1rem;
+    width: 10vw;
+    font-family: sans-serif;
+}
+
+#scroll{
+    display: flex;
+    /* justify-content: flex-end; */
+    /* align-items: center; */
+    /* gap: 100px; */
+    width: 100%;
+    /* overflow: hidden; */
+    height: 16vw;
+    overflow: hidden;
+    /* padding: 5rem; */
+}
+
+#container{
+    width: 110vw;
+    display: flex;
+    align-items: center;
+    animation-name: scroll;
+    animation-duration: 20s ;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+}
+
+#container img{
+    display: inline;
+    margin-left: 10vw;
+    height: 6vh;
+}
+
+@keyframes scroll {
+    from{
+        transform: translateX(0);
+    }to{
+        transform: translateX(-100%)
+    }
+}
+
+.post-marquee{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    height: 50vh;
+    padding-bottom: 7rem;
+    border-bottom: 1px solid grey;
+    position: relative;
+}
+
+.post-marquee div{
+    width: 22vw;
+    height: 35vh;
+    padding: 5rem 1rem 1rem 1rem;
+    background-color: #F4F4F5;
+
+}
+
+.post-marquee div h1{
+    font-size: 2rem;
+    font-weight: 100;
+    padding: 1rem;
+}
+
+.post-marquee div p{
+    font-size: 1.2rem;
+    color: #525970;
+    padding: 1rem;
+}
+
+.post-marquee div h2{
+    font-size: 1rem;
+    padding: 1rem;
+    font-weight: 100;
+}
+
+.post-marquee>h1{
+    font-size: 0.8rem;
+    font-weight: 100;
+    position: absolute;
+    bottom: 1rem;
+    left: 0;
+}
+
+.selected-work-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+}
+
+.selected-work-heading button{
+    padding: 1rem 2rem;
+    border: 1px solid black;
+    border-radius: 2rem;
+    background: none
+}
+
+.res-divs{
+    width: 100%;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.res-divs>div{
+    width: 40vw;
+}
+
+.res-divs div img{
+    width: 100% ;
+} 
+
+.res-divs div div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.res-divs div div h1{
+    font-size: 1.3rem;
+    font-weight: 100;
+}
+
+.res-divs div div button{
+    padding: 0.5rem 1rem;
+    background: none;
+    border: 1px solid black;
+    border-radius: 1.4rem;
+}
