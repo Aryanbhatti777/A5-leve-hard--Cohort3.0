@@ -453,12 +453,18 @@ header nav div {
     font-size:0.8rem
 }
 
+.teamofexpertstext button:hover{
+    background-color: black;
+    color: white
+}
+
 .team4cols{
     display: flex;
     justify-content: flex-start;
     align-items: center;
     gap: 2rem;
-    width: 100vw
+    width: 100vw;
+    padding-bottom: 5rem;
 }
 
 .team4cols div:first-child{
@@ -566,3 +572,235 @@ header nav div {
     transform: translateY(-4rem);
 }
 
+.logipsum{
+    display: flex;
+    justify-content: flex-end;
+    align-items: right;
+    height: 52vh;
+    width: 50vw;
+    padding-left: 35%;
+    gap: 10rem;
+    padding-top: 5rem;
+    border-bottom: 1px solid rgb(211, 206, 206);
+}
+
+.logipsum-text{
+    display: flex;
+    justify-content: flex-start;
+    align-items: left;
+    gap: 2rem;
+    flex-direction: column;
+    height: 20vh;
+    width: 80%;
+    
+}
+
+.logipsum-text h1{
+    font-size: 2rem;
+    font-weight: 100;
+}
+
+.contact{
+    display:flex;
+    justify-content: flex-start;
+    align-items:top;
+    gap: 15rem;
+    padding: 6rem 0 0 5rem;
+    width: 90vw;
+    height: 60vh;
+    background-color: #F1F6F5
+}
+
+.contact div:first-child h1{
+    font-size: 1rem;
+    font-weight: 100;
+}
+
+.contact-content h1{
+    font-size: 4rem;
+    font-weight: 100;
+    padding-bottom: 1.5rem;
+}
+
+.contact-content p{
+    font-size: 1.5rem;
+    padding-bottom: 1rem;
+}
+
+.contact-content button{
+    padding: 1rem 2rem;
+    background: black;
+    color: white;
+    border-radius: 2rem;
+    font-weight: 100;
+    font-size: 1rem;
+}
+
+.blog-text{
+    height: 15vh;
+    border-bottom: 1px solid grey
+}
+
+.blog-text h1{
+    font-size: 1rem;
+    font-weight: 100;
+    color: rgb(48, 46, 46);
+    position: relative;
+    top: 80%
+}
+
+.insightsonbranding{
+    height: 20vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.insightsonbranding h1{
+    font-size: 3rem;
+    font-weight: 100
+}
+
+.insightsonbranding button{
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    background: none; 
+    border: 1px solid black;
+    font-size: 1rem;
+
+}
+
+.insightsonbranding button:hover{
+    background-color: black;
+    color: white
+}
+
+.insights-4cols{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2rem;
+    width: 100vw;
+    padding-bottom: 5rem;
+
+}
+
+.insights-4cols img{
+    width: 20vw;
+    transition: all ease 0.8s;
+}
+
+.insights-4cols img:hover{
+    transform: scale(1.15)
+}
+
+.insights-4cols>div{
+    width: 20vw;
+    overflow: hidden;
+    height: 60vh;
+}
+
+.insights-4cols div div:nth-child(2){
+    display: flex;
+    justify-content: flex-start;
+    align-items: left;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.insights-4cols div h1:first-child{
+    font-size: 1.2rem;
+    font-weight: 100;
+}
+
+.insights-4cols div h1:nth-child(2){
+    font-size: 1rem;
+    font-weight: 100;
+}
+
+.insight-image-div{
+    overflow: hidden;
+}
+
+.pre-footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: top;
+    padding-bottom: 4rem;
+    border-bottom: 1px solid grey
+}
+
+.footer-logo div img{
+    padding: 1rem;
+}
+
+.footer-logo div:nth-child(2){
+    padding: 1rem;
+}
+
+.footer-logo div:nth-child(2) i{
+    padding: 1rem;
+    border-radius: 50%;
+    background-color:#F0F8FF;
+    color: black;
+    font-size: 1.2rem;
+}
+
+.f-head{
+    padding: 1rem;
+    width: 100%;
+    border-bottom: 1px solid grey;
+    position: relative
+}
+
+.f-head h1{
+    font-size: 1.2rem;
+    font-weight: 100;
+    text-align: left;
+    position: absolute;
+    left: 0;
+    bottom: 1rem
+}
+
+.footer-content div:nth-child(2) h1{
+    font-size: 1rem;
+    font-weight: 100;
+    padding-top: 1rem;
+}
+
+.footer-content div:nth-child(2) button{
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    background-color: black;
+    color: white;
+    font-size: 1rem;
+    font-weight: 100;
+    margin-top: 1.5rem;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    color: grey;
+    padding: 1.3rem
+}
+
+footer h1 {
+    font-size: 0.9rem;
+    font-weight: 100;
+}
+
+footer h1:first-child span{
+    color: black;
+    text-decoration: underline;
+}
+
+footer h1:nth-child(2) span{
+    padding-left: 2rem;
+}
